@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<robot name="sim2d_robot">
+
+    <ros2_control name="Sim2DSystem" type="system">
+        <hardware>
+            <plugin>sim2d_ros2_control/Sim2DSystemHardware</plugin>
+        </hardware>
+        <joint name="linear_velocity_x">
+            <command_interface name="velocity"/>
+            <state_interface name="velocity"/>
+            <state_interface name="position"/>
+        </joint>
+        <joint name="angular_velocity_z">
+            <command_interface name="velocity"/>
+            <state_interface name="velocity"/>
+            <state_interface name="position"/>
+        </joint>
+    </ros2_control>
+
+</robot>

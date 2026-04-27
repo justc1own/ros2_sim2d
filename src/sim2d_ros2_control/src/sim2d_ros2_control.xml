@@ -1,0 +1,9 @@
+<library path="libsim2d_ros2_control_lib.so">
+  <class name="sim2d_ros2_control/Sim2DSystemHardware"
+         type="sim2d_ros2_control::Sim2DSystemHardware"
+         base_class_type="hardware_interface::SystemInterface">
+    <description>
+      The sim2d robot simulation system interface.
+    </description>
+  </class>
+</library>
